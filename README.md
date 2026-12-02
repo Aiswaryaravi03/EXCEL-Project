@@ -1,2 +1,1 @@
-#Sample-Project
-This is a sample Excel project
+This is my sample Excel project
